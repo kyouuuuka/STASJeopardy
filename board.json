@@ -2,23 +2,23 @@
   "rounds": [
     [
       {
-        "name": "Minecraft Mobs",
+        "name": "Hello, Thank You, Goodbye",
         "clues": [
-          {"clue":"","image":"COW_SHADOW.jpg","answer":"Cow","answerImage":"COW.png"},
-          {"clue":"","image":"ENDERMAN_SHADOW.jpg","answer":"Enderman","answerImage":"ENDERMAN.png"},
-          {"clue":"","image":"GHAST_SHADOW.jpg","answer":"Ghast","answerImage":"GHAST.webp"},
-          {"clue":"","image":"IRON_GOLEM_SHADOW.jpg","answer":"Iron Golem","answerImage":"IRON_GOLEM.webp"},
-          {"clue":"","image":"STRIDER_SHADOW.jpg","answer":"Strider","answerImage":"STRIDER.jpg"}
+          {"clue":"Kamusta, Salamat, Paalam","image":"","answer":"Filipino","answerImage":""},
+          {"clue":"Hola, Gracias, Adios","image":"","answer":"Spanish","answerImage":""},
+          {"clue":"Bonjour, Merci, Au Revoir","image":"","answer":"French","answerImage":""},
+          {"clue":"Ciao, Grazie, Arrivederci","image":"","answer":"Italian","answerImage":""},
+          {"clue":"Guten Tag, Danke, Auf Wiederschen","image":"","answer":"","answerImage":""}
         ]
       },
       {
-        "name": "Category 2",
+        "name": "Kaldereta Afritada Menudo",
         "clues": [
-          {"clue":"Board 1 clue for category 2, row 1","image":"","answer":"Answer 1-2-1","answerImage":""},
-          {"clue":"Board 1 clue for category 2, row 2","image":"","answer":"Answer 1-2-2","answerImage":""},
-          {"clue":"Board 1 clue for category 2, row 3","image":"","answer":"Answer 1-2-3","answerImage":""},
-          {"clue":"Board 1 clue for category 2, row 4","image":"","answer":"Answer 1-2-4","answerImage":""},
-          {"clue":"Board 1 clue for category 2, row 5","image":"","answer":"Answer 1-2-5","answerImage":""}
+          {"clue":"","image":"MENUDO.jpg","answer":"Menudo","answerImage":""},
+          {"clue":"","image":"","answer":"","answerImage":""},
+          {"clue":"","image":"","answer":"","answerImage":""},
+          {"clue":"","image":"","answer":"","answerImage":""},
+          {"clue":"","image":"","answer":"","answerImage":""}
         ]
       },
       {
